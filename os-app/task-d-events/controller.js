@@ -8,6 +8,7 @@ const uAscending = function (a, b) {
 const mod = {
 
 	OLSKControllerTasks () {
+		return [];
 		return [{
 			OLSKTaskName: 'ZDAEventsStartFetch',
 			OLSKTaskFireTimeInterval: 20,
