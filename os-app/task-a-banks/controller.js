@@ -200,7 +200,7 @@ const mod = {
 	_DataHotfixProject (e) {
 		Object.entries({
 			ZDAProjectURL: {
-				'http://draw.io/': 'https://www.drawio.com/',
+				// 'http://draw.io/': 'https://www.drawio.com/',
 			},
 		}).forEach(function ([key, changes]) {
 			Object.entries(changes).forEach(function ([source, destination]) {
