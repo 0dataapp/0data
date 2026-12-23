@@ -47,6 +47,7 @@ const mod = {
 			'https://find.internet4000.com/public/favicon/android-chrome-512x512.png': 'https://find.internet4000.com/public/favicons/apple-touch-icon.png',
 			'https://hihayk.github.io/logo512.png': 'https://hihayk.github.io/shaper/logo192.png',
 			'https://petrolette.space/public/images/favicons/android-chrome-256x256.png': 'https://petrolette.space/static/images/favicons/apple-touch-icon.png',
+			'https://draw.io/icon-512-maskable.png': 'https://app.diagrams.net/images/apple-touch-icon.png',
 		}).forEach(function ([source, destination]) {
 			if (url.match(source)) {
 				url = destination;
