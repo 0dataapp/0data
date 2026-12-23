@@ -10,9 +10,9 @@ const mod = {
 	OLSKControllerTasks () {
 		return [{
 			OLSKTaskName: 'ZDAEventsStartFetch',
-			OLSKTaskFireTimeInterval: 1,
+			OLSKTaskFireTimeInterval: 20,
 			OLSKTaskShouldBePerformed () {
-				return true;
+				return false;
 			},
 			OLSKTaskCallback: (function () {
 				require('OLSKModule').OLSKModuleLifecycleSetup(mod);
